@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- TukarSkill is a demo with sample data: rules and seed data are pure functions in `src/lib/tukarskill.ts` (tested in `src/test/tukarskill.test.ts`), state lives in `src/hooks/use-tukarskill.ts` and is kept in browser storage. Why: no accounts or shared data yet; swap the hook for a backend when that changes.
+- Role and tab are URL search params on `/` (`peran`, `tab`). Why: back button and reload keep the screen.
